@@ -17,7 +17,7 @@ If you don't wish to preserve the ZAP session as a baseline for launching an att
 $ZAP_INSTALLATION_DIR/zap.sh -daemon -config api.disablekey=true
 ```
 
-ZAP's daemon mode will launch the proxy on port 11000 by default.  Go [here](wiki/Configure-WebDriver-to-proxy-via-OWASP-ZAP) for info on how to configure WebDriver to proxy via ZAP. 
+ZAP's daemon mode will launch the proxy on port 11000 by default.  Go [here](Configure-WebDriver-to-proxy-via-OWASP-ZAP) for info on how to configure WebDriver to proxy via ZAP. 
 
 ## Starting ZAP to capture a named session
 You can define the session location with `-dir` and name with `-newsession`:
