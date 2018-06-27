@@ -5,6 +5,8 @@ This page only addresses the command line options required to start [OWASP ZAP](
 
 A more comprehensive list of ZAP command line options can be found in the [zaproxy project](https://github.com/zaproxy/zap-core-help/wiki/HelpCmdline)
 
+Information on downloading and installing OWASP ZAP can be found [here](https://github.com/zaproxy/zaproxy/wiki/Downloads).
+
 # Starting ZAP from the command line
 Each of the below commands include the option `-config api.disablekey=true`.  The zap-automation tool is only intended for local use against locally running services, and therefore doesn't yet support providing an api key so we always disable this feature. 
 
