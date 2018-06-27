@@ -1,5 +1,3 @@
-As a pre-requisite, [Download](https://github.com/zaproxy/zaproxy/wiki/Downloads) and install ZAP Proxy.
-
 Within your WebDriver project you will need to configure the driver to proxy all requests via the ZAP Proxy.
 
 For FirefoxDriver:
@@ -37,5 +35,4 @@ var driver = new ChromeDriver(options)
 
 # References
 - [ZAP Tutorials](https://github.com/zaproxy/zaproxy/wiki/Videos) 
-- [ZAP Download](https://github.com/zaproxy/zaproxy/wiki/Downloads) 
 - [Selenium WebDriver](https://github.com/SeleniumHQ/selenium)
