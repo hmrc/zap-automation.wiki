@@ -1,3 +1,4 @@
+## Proxy WebDriver Tests
 Within your WebDriver project you will need to configure the driver to proxy all requests via the ZAP Proxy.
 
 For FirefoxDriver:
@@ -32,7 +33,16 @@ options.addArguments("--proxy-server=http://localhost:11000")
 var driver = new ChromeDriver(options)
 ```     
 
+## Proxy API Tests
+Similar to how you'd configure WebDriver within your test suite, you will need to configure your HTTP Client of choice to proxy requests via ZAP.  For example, you'd configure [RestAssured.io](http://rest-assured.io/) like this:
+```scala
+import io.restassured.RestAssured
 
-# References
+...
+
+RestAssured.proxy("localhost", PROXY_PORT);
+```
+
+## References
 - [ZAP Tutorials](https://github.com/zaproxy/zaproxy/wiki/Videos) 
 - [Selenium WebDriver](https://github.com/SeleniumHQ/selenium)
